@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiFunction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Retrieves all Tasks of Type &quot;What I Do&quot; for the given user.</description>
+    <invocationTarget>WhatIDoAction_GetTasks</invocationTarget>
+    <invocationTargetType>apex</invocationTargetType>
+    <isConfirmationRequired>false</isConfirmationRequired>
+    <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+    <masterLabel>Get &quot;What I Do&quot; Tasks</masterLabel>
+</GenAiFunction>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ParentAnalysis__c</fullName>
+    <deleteConstraint>Restrict</deleteConstraint>
+    <description>The parent Analysis record</description>
+    <label>Parent Analysis</label>
+    <referenceTo>Analysis__c</referenceTo>
+    <relationshipLabel>Chunk Results</relationshipLabel>
+    <relationshipName>ChunkResults</relationshipName>
+    <required>true</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

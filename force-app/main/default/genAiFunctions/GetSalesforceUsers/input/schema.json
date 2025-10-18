@@ -1,0 +1,14 @@
+{
+  "required" : [ "name" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "name" : {
+      "title" : "Name",
+      "description" : "The Name of the user whose ID is to be retrieved.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

@@ -1,0 +1,35 @@
+<template>
+  <lightning-card>
+    <lightning-spinner
+      lwc:if={isLoading}
+      alternative-text="Loading"
+    ></lightning-spinner>
+
+    <div class="slds-p-horizontal_small">
+      <p class="slds-text-heading_medium">
+        Enter a First Name that is more than one move away from <i>Bob</i> and
+        you'll throw an error, which for the purpose of this demo... is good!
+      </p>
+
+      <p class="slds-m-bottom_small">
+        It's called the Levenshtein distance. Learning is fun!
+      </p>
+
+      <lightning-record-edit-form
+        object-api-name="Contact"
+        onload={handleLoad}
+        onsuccess={handleSuccess}
+        onerror={handleError}
+      >
+        <lightning-input-field field-name="Name"> </lightning-input-field>
+        <lightning-button
+          class="slds-m-top_small"
+          variant="brand"
+          type="submit"
+          label="Create Contact"
+        >
+        </lightning-button>
+      </lightning-record-edit-form>
+    </div>
+  </lightning-card>
+</template>

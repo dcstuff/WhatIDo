@@ -1,0 +1,108 @@
+<template>
+  <lightning-card>
+    <lightning-spinner
+      lwc:if={showSpinner}
+      alternative-text={spinnerAltText}
+      variant="brand"
+    ></lightning-spinner>
+
+    <article class="slds-card" part="card">
+      <div class="slds-card__header slds-grid">
+        <header class="slds-media slds-has-flexi-truncate" part="header">
+          <div class="slds-media__body slds-p-right_small" part="title">
+            <h2 class="slds-card__header-title">
+              <span class="slds-text-heading_small slds-truncate"
+                >{label.Title}</span
+              >
+            </h2>
+            <lightning-formatted-rich-text
+              value={label.Help}
+            ></lightning-formatted-rich-text>
+          </div>
+
+          <div class="slds-no-flex" part="actions">
+            <slot name="actions">
+              <lightning-layout>
+                <lightning-layout-item>
+                  <lightning-record-picker
+                    label={label.Button_User_Picker}
+                    placeholder={label.Button_User_Picker_Placeholder}
+                    variant="label-hidden"
+                    object-api-name="User"
+                    value={userId}
+                    onchange={handleUserChange}
+                  ></lightning-record-picker>
+                </lightning-layout-item>
+
+                <lightning-layout-item class="slds-m-left_xx-small">
+                  <lightning-combobox
+                    label="Limit"
+                    variant="label-hidden"
+                    value={limit}
+                    options={limits}
+                    onchange={handleLimitChange}
+                  ></lightning-combobox>
+                </lightning-layout-item>
+
+                <lightning-layout-item class="slds-m-left_xx-small">
+                  <lightning-button-icon
+                    icon-name="utility:refresh"
+                    alternative-text={label.Button_Refresh}
+                    variant="label-hidden"
+                    onclick={handleRefresh}
+                  ></lightning-button-icon>
+                </lightning-layout-item>
+              </lightning-layout>
+
+              <lightning-layout>
+                <lightning-layout-item>
+                  <lightning-file-upload
+                    label={label.Button_Upload}
+                    accept={acceptedFileFormats}
+                    onuploadfinished={handleUploadFinished}
+                    variant="label-hidden"
+                  ></lightning-file-upload>
+                </lightning-layout-item>
+              </lightning-layout>
+            </slot>
+          </div>
+        </header>
+      </div>
+
+      <div class="slds-card__body" part="body">
+        <slot>
+          <div
+            class="slds-m-bottom_x-small slds-m-horizontal_x-small slds-align_absolute-center"
+          >
+            <lightning-button
+              label={label.Button_Submit}
+              variant="brand"
+              onclick={handleLogRequest}
+              disabled={isDisabled}
+            ></lightning-button>
+          </div>
+
+          <lightning-datatable
+            columns={columns}
+            data={logs}
+            selected-rows={selectedRows}
+            key-field="Id"
+            max-row-selection="1"
+            onrowselection={handleRowSelection}
+          ></lightning-datatable>
+
+          <div
+            class="slds-m-top_x-small slds-m-horizontal_x-small slds-align_absolute-center"
+          >
+            <lightning-button
+              label={label.Button_Submit}
+              variant="brand"
+              onclick={handleLogRequest}
+              disabled={isDisabled}
+            ></lightning-button>
+          </div>
+        </slot>
+      </div>
+    </article>
+  </lightning-card>
+</template>

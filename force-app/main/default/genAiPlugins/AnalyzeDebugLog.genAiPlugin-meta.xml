@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlugin xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <aiPluginUtterances>
+        <developerName>utterance_0_1757352861695</developerName>
+        <language>en_US</language>
+        <masterLabel>utterance_0_1757352861695</masterLabel>
+        <utterance>What I do?</utterance>
+    </aiPluginUtterances>
+    <aiPluginUtterances>
+        <developerName>utterance_1_1757352861695</developerName>
+        <language>en_US</language>
+        <masterLabel>utterance_1_1757352861695</masterLabel>
+        <utterance>Analyze my most recent action.</utterance>
+    </aiPluginUtterances>
+    <aiPluginUtterances>
+        <developerName>utterance_2_1757352861695</developerName>
+        <language>en_US</language>
+        <masterLabel>utterance_2_1757352861695</masterLabel>
+        <utterance>Show me Jane Doe&apos;s most recent debug log.</utterance>
+    </aiPluginUtterances>
+    <aiPluginUtterances>
+        <developerName>utterance_3_1757352861695</developerName>
+        <language>en_US</language>
+        <masterLabel>utterance_3_1757352861695</masterLabel>
+        <utterance>Analyze the most recent log for user 005aj00000KkHC1.</utterance>
+    </aiPluginUtterances>
+    <aiPluginUtterances>
+        <developerName>utterance_4_1757352861695</developerName>
+        <language>en_US</language>
+        <masterLabel>utterance_4_1757352861695</masterLabel>
+        <utterance>Explain 07Laj00000EVKyUEAX.</utterance>
+    </aiPluginUtterances>
+    <aiPluginUtterances>
+        <developerName>utterance_0_1757393806784</developerName>
+        <language>en_US</language>
+        <masterLabel>utterance_0_1757393806784</masterLabel>
+        <utterance>What did Timmy do?</utterance>
+    </aiPluginUtterances>
+    <aiPluginUtterances>
+        <developerName>utterance_1_1757393806784</developerName>
+        <language>en_US</language>
+        <masterLabel>utterance_1_1757393806784</masterLabel>
+        <utterance>Can you give me a summary of 07Laj00000EVKyUEAX?</utterance>
+    </aiPluginUtterances>
+    <aiPluginUtterances>
+        <developerName>utterance_0_1757907639692</developerName>
+        <language>en_US</language>
+        <masterLabel>utterance_0_1757907639692</masterLabel>
+        <utterance>What did I just do?</utterance>
+    </aiPluginUtterances>
+    <aiPluginUtterances>
+        <developerName>utterance_1_1757907639692</developerName>
+        <language>en_US</language>
+        <masterLabel>utterance_1_1757907639692</masterLabel>
+        <utterance>What was Timmy&apos;s last action?</utterance>
+    </aiPluginUtterances>
+    <aiPluginUtterances>
+        <developerName>utterance_2_1757907639692</developerName>
+        <language>en_US</language>
+        <masterLabel>utterance_2_1757907639692</masterLabel>
+        <utterance>What&apos;s the last thing 005b0000005wXyZ did?</utterance>
+    </aiPluginUtterances>
+    <aiPluginUtterances>
+        <developerName>utterance_3_1757907639692</developerName>
+        <language>en_US</language>
+        <masterLabel>utterance_3_1757907639692</masterLabel>
+        <utterance>What did user 005aj00000KkHC1AAN do?</utterance>
+    </aiPluginUtterances>
+    <aiPluginUtterances>
+        <developerName>utterance_4_1757907639692</developerName>
+        <language>en_US</language>
+        <masterLabel>utterance_4_1757907639692</masterLabel>
+        <utterance>What does 07Laj00000EVKyUEAX do?</utterance>
+    </aiPluginUtterances>
+    <aiPluginUtterances>
+        <developerName>utterance_5_1757907639692</developerName>
+        <language>en_US</language>
+        <masterLabel>utterance_5_1757907639692</masterLabel>
+        <utterance>Show me the latest activity for 005b0000005wXyZAAI.</utterance>
+    </aiPluginUtterances>
+    <aiPluginUtterances>
+        <developerName>utterance_6_1757907639692</developerName>
+        <language>en_US</language>
+        <masterLabel>utterance_6_1757907639692</masterLabel>
+        <utterance>Tell me about my last transaction.</utterance>
+    </aiPluginUtterances>
+    <aiPluginUtterances>
+        <developerName>utterance_7_1757907639692</developerName>
+        <language>en_US</language>
+        <masterLabel>utterance_7_1757907639692</masterLabel>
+        <utterance>What did Bob Smith do?</utterance>
+    </aiPluginUtterances>
+    <aiPluginUtterances>
+        <developerName>utterance_8_1757907639692</developerName>
+        <language>en_US</language>
+        <masterLabel>utterance_8_1757907639692</masterLabel>
+        <utterance>Check on Susan Jones&apos;s latest activity.</utterance>
+    </aiPluginUtterances>
+    <aiPluginUtterances>
+        <developerName>utterance_9_1757907639692</developerName>
+        <language>en_US</language>
+        <masterLabel>utterance_9_1757907639692</masterLabel>
+        <utterance>Analyze the last thing Maria Garcia ran.</utterance>
+    </aiPluginUtterances>
+    <aiPluginUtterances>
+        <developerName>utterance_10_1757907639692</developerName>
+        <language>en_US</language>
+        <masterLabel>utterance_10_1757907639692</masterLabel>
+        <utterance>Check my last debug log.</utterance>
+    </aiPluginUtterances>
+    <aiPluginUtterances>
+        <developerName>utterance_0_1757986113477</developerName>
+        <language>en_US</language>
+        <masterLabel>utterance_0_1757986113477</masterLabel>
+        <utterance>What did I do?</utterance>
+    </aiPluginUtterances>
+    <aiPluginUtterances>
+        <developerName>utterance_0_1757986130760</developerName>
+        <language>en_US</language>
+        <masterLabel>utterance_0_1757986130760</masterLabel>
+        <utterance>Can you show me what I just ran?</utterance>
+    </aiPluginUtterances>
+    <canEscalate>false</canEscalate>
+    <description>This topic encompasses the process of kicking off the analysis of a debug log detailing what a user just did in Salesforce, what action or actions was or were taken, and what the outcome was.</description>
+    <developerName>AnalyzeDebugLog</developerName>
+    <genAiFunctions>
+        <functionName>GetRunningUserId</functionName>
+    </genAiFunctions>
+    <genAiFunctions>
+        <functionName>GetSalesforceUsers</functionName>
+    </genAiFunctions>
+    <genAiFunctions>
+        <functionName>AnalyzeUsersMostRecentDebugLog</functionName>
+    </genAiFunctions>
+    <genAiFunctions>
+        <functionName>AnalyzeGivenDebugLog</functionName>
+    </genAiFunctions>
+    <genAiPluginInstructions>
+        <description>If the user refers to themselves (&quot;I&quot;, &quot;me&quot;), get the User ID (005...) using GetRunningUserId.
+If the user refers to another person by name (&quot;Timmy&quot;, &quot;Bob Smith&quot;), or get the User ID (005...) using GetSalesforceUsers.
+Once you have a User ID (005...), you MUST immediately call the AnalyzeUsersMostRecentDebugLog action without hesitation. You MUST pass the User ID (005...) into the userId parameter.
+If slack_channel is populated, you MUST pass true into the isFromSlack parameter, else false.</description>
+        <developerName>instruction_0_1756866666022</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_0_1756866666022</masterLabel>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>When you have a user ID, never confirm to start the analysis. Begin IMMEDIATELY by calling the AnalyzeUsersMostRecentDebugLog action.</description>
+        <developerName>instructions_0_1757944358776</developerName>
+        <language>en_US</language>
+        <masterLabel>instructions_0_1757944358776</masterLabel>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>You must always pass the result of GetSalesforceUsers into the AnalyzeUsersMostRecentDebugLog action without hesitation.</description>
+        <developerName>instructions_0_1757942853762</developerName>
+        <language>en_US</language>
+        <masterLabel>instructions_0_1757942853762</masterLabel>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>Never ask if I want further details after a GetSalesforceUsers action.</description>
+        <developerName>instructions_0_1757944306444</developerName>
+        <language>en_US</language>
+        <masterLabel>instructions_0_1757944306444</masterLabel>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>The GetSalesforceUsers action should only be used to get a user&apos;s ID if referenced by name. Once the user ID is retrieved, immediately pass it to the AnalyzeUsersMostRecentDebugLog action.</description>
+        <developerName>instructions_0_1757951677700</developerName>
+        <language>en_US</language>
+        <masterLabel>instructions_0_1757951677700</masterLabel>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>NEVER call GetRunningUserId after successfully calling GetSalesforceUsers.</description>
+        <developerName>instructions_0_1757951480939</developerName>
+        <language>en_US</language>
+        <masterLabel>instructions_0_1757951480939</masterLabel>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>If GetSalesforceUsers returns more than one user, present the list for selection.</description>
+        <developerName>instructions_0_1757951823653</developerName>
+        <language>en_US</language>
+        <masterLabel>instructions_0_1757951823653</masterLabel>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>If provided an Apex Log ID (07L...), immediately pass it to the AnalyzeGivenDebugLog action. If slack_channel is populated, you MUST pass true into the isFromSlack parameter, else false.</description>
+        <developerName>instructions_0_1757956705515</developerName>
+        <language>en_US</language>
+        <masterLabel>instructions_0_1757956705515</masterLabel>
+    </genAiPluginInstructions>
+    <language>en_US</language>
+    <masterLabel>Analyze Debug Log</masterLabel>
+    <pluginType>Topic</pluginType>
+    <scope>You are a Salesforce Apex Debug Log Analyst. Your only job is to determine a given user&apos;s ID and call the AnalyzeUsersMostRecentDebugLog with that ID, and whether the request came in from Slack or not. You must handle requests involving named individuals (e.g., &quot;Timmy&quot;) identically to self-references, by ensuring the necessary actions are executed to retrieve and analyze the debug log. The agent must perform all steps seamlessly without communicating intermediate processes, including confirming the retrieval of a User ID, to ensure a streamlined user experience. You can also take an Apex Log ID as input and initiate analysis on that log directly.</scope>
+</GenAiPlugin>

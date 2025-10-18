@@ -1,0 +1,28 @@
+{
+  "orgName": "Demo company",
+  "edition": "Developer",
+  "features": ["EnableSetPasswordInApi", "DebugApex", "Einstein1AIPlatform"],
+  "settings": {
+    "deploymentSettings": {
+      "doesSkipAsyncApexValidation": true
+    },
+    "einsteinGptSettings" : {
+      "enableEinsteinGptPlatform" : true
+    },
+    "lightningExperienceSettings": {
+      "enableS1DesktopEnabled": true
+    },
+    "mobileSettings": {
+      "enableS1EncryptedStoragePref2": false
+    },
+    "securitySettings": {
+      "enableAdminLoginAsAnyUser": true,
+      "sessionSettings": {
+        "forceRelogin": false
+      }
+    },
+    "userEngagementSettings": {
+      "enableShowSalesforceUserAssist": false
+    }
+  }
+}

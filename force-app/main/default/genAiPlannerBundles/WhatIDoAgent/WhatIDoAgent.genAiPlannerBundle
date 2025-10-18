@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlannerBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <attributeMappings>
+        <attributeName>AnalyzeDebugLog.GetRunningUserId.output_output</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>UserId</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <description>Analyzes Salesforce debug logs so as to explain to users what they did.</description>
+    <genAiFunctions>
+        <genAiFunctionName>EmployeeCopilot__AnswerQuestionsWithKnowledge</genAiFunctionName>
+    </genAiFunctions>
+    <genAiPlugins>
+        <genAiPluginName>AnalyzeDebugLog</genAiPluginName>
+    </genAiPlugins>
+    <genAiPlugins>
+        <genAiPluginName>Task_Management</genAiPluginName>
+    </genAiPlugins>
+    <masterLabel>What I Do?! Agent</masterLabel>
+    <plannerType>AiCopilot__ReAct</plannerType>
+    <ruleExpressionAssignments>
+        <ruleExpressionName>Running_user_not_established</ruleExpressionName>
+        <targetName>AnalyzeDebugLog.GetRunningUserId</targetName>
+        <targetType>PluginFunction</targetType>
+    </ruleExpressionAssignments>
+    <ruleExpressions>
+        <conditions>
+            <leftOperand>UserId</leftOperand>
+            <leftOperandType>Variable</leftOperandType>
+            <operator>isNotEmpty</operator>
+        </conditions>
+        <expressionLabel>Running user established</expressionLabel>
+        <expressionName>Running_User_established</expressionName>
+        <expressionType>sel</expressionType>
+    </ruleExpressions>
+    <ruleExpressions>
+        <conditions>
+            <leftOperand>UserId</leftOperand>
+            <leftOperandType>Variable</leftOperandType>
+            <operator>isEmpty</operator>
+        </conditions>
+        <expressionLabel>Running user not established</expressionLabel>
+        <expressionName>Running_user_not_established</expressionName>
+        <expressionType>sel</expressionType>
+    </ruleExpressions>
+</GenAiPlannerBundle>

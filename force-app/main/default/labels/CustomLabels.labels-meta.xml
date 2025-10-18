@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
+    <labels>
+        <fullName>Button_Refresh</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Refresh Button</shortDescription>
+        <value>Refresh</value>
+    </labels>
+    <labels>
+        <fullName>Button_Slack_Go_To_Analysis</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Slack Go to Analysis Button</shortDescription>
+        <value>Open Analysis in Salesforce</value>
+    </labels>
+    <labels>
+        <fullName>Button_Slack_Go_To_Task</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Slack Go to Task Button</shortDescription>
+        <value>Open Task in Salesforce</value>
+    </labels>
+    <labels>
+        <fullName>Button_Submit</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Submit Button</shortDescription>
+        <value>What I Do?!</value>
+    </labels>
+    <labels>
+        <fullName>Button_Upload</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Upload Button</shortDescription>
+        <value>Dump your big logs here!</value>
+    </labels>
+    <labels>
+        <fullName>Button_User_Picker</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Select User Button</shortDescription>
+        <value>Filter by user</value>
+    </labels>
+    <labels>
+        <fullName>Button_User_Picker_Placeholder</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Select User Button Placeholder</shortDescription>
+        <value>Search users...</value>
+    </labels>
+    <labels>
+        <fullName>Column_Application</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Application column</shortDescription>
+        <value>Application</value>
+    </labels>
+    <labels>
+        <fullName>Column_ID</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>ID column</shortDescription>
+        <value>Log ID</value>
+    </labels>
+    <labels>
+        <fullName>Column_Operation</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Operation column</shortDescription>
+        <value>Operation</value>
+    </labels>
+    <labels>
+        <fullName>Column_Size</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Size column</shortDescription>
+        <value>Size</value>
+    </labels>
+    <labels>
+        <fullName>Column_Status</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Status column</shortDescription>
+        <value>Status</value>
+    </labels>
+    <labels>
+        <fullName>Column_Time</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Time column</shortDescription>
+        <value>Time</value>
+    </labels>
+    <labels>
+        <fullName>Column_User</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>User column</shortDescription>
+        <value>User</value>
+    </labels>
+    <labels>
+        <fullName>Error</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error</shortDescription>
+        <value>What I Do?! Error</value>
+    </labels>
+    <labels>
+        <fullName>Error_Analysis</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Analysis error</shortDescription>
+        <value>There was an error starting the analysis</value>
+    </labels>
+    <labels>
+        <fullName>Error_Fetching</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Fetch error</shortDescription>
+        <value>There was an error retrieving the debug logs</value>
+    </labels>
+    <labels>
+        <fullName>Error_Heap_Size</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error Log Over Heap Size</shortDescription>
+        <value>Use the Upload function to analyze logs larger than 12 MB</value>
+    </labels>
+    <labels>
+        <fullName>Error_Heap_Size_In_Action</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error Log Over Heap Size In Action</shortDescription>
+        <value>This log is above the 12 MB limit. Upload the log using the What I Do?! companion app&apos;s Upload function in Salesforce for complete analysis!</value>
+    </labels>
+    <labels>
+        <fullName>Error_Missing_Slack_Team_Id</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error missing Slack Team Id</shortDescription>
+        <value>Missing Slack Team ID in What I Do?! Settings custom settings.</value>
+    </labels>
+    <labels>
+        <fullName>Error_Missing_Slack_User_Id</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error missing Slack User Id</shortDescription>
+        <value>Can\&apos;t find running user&apos;s matching Slack User ID</value>
+    </labels>
+    <labels>
+        <fullName>Error_Notification_Prefix</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error notification prefix</shortDescription>
+        <value>Error analyzing log {0}</value>
+    </labels>
+    <labels>
+        <fullName>Error_Notification_Prefix_File</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error notification prefix file</shortDescription>
+        <value>Error analyzing {0}</value>
+    </labels>
+    <labels>
+        <fullName>Error_Queueable_Failure</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error queueable failure</shortDescription>
+        <value>Queueable job [{0}] failed due to unhandled exception: {1}</value>
+    </labels>
+    <labels>
+        <fullName>Help</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Help</shortDescription>
+        <value>&lt;p&gt;Make sure that debug logs are on full for the user whose log you want to analyze. The more ya log, the more you can analyze and blah blah blah...&lt;/p&gt;&lt;p&gt;Have you already downloaded the log you want analyzed? Swell! Just use the button on the right and upload the dang thing!&lt;/p&gt;</value>
+    </labels>
+    <labels>
+        <fullName>Length_Bytes</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Bytes</shortDescription>
+        <value>bytes</value>
+    </labels>
+    <labels>
+        <fullName>Length_Kilobytes</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Kilobytes</shortDescription>
+        <value>KB</value>
+    </labels>
+    <labels>
+        <fullName>Length_Megabytes</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Megabytes</shortDescription>
+        <value>MB</value>
+    </labels>
+    <labels>
+        <fullName>Partial_analysis</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Partial analysis</shortDescription>
+        <value>Partial analysis.</value>
+    </labels>
+    <labels>
+        <fullName>Slack_File_Analysis_Header</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Slack File Analysis Header</shortDescription>
+        <value>Analysis of {0}</value>
+    </labels>
+    <labels>
+        <fullName>Slack_Log_Analysis_Header</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Slack Log Analysis Header</shortDescription>
+        <value>Analysis of log {0}</value>
+    </labels>
+    <labels>
+        <fullName>Slack_Task_Error_Source</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Slack Task Error Source</shortDescription>
+        <value>Error Source</value>
+    </labels>
+    <labels>
+        <fullName>Slack_Task_Error_Type</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Slack Task Error Type</shortDescription>
+        <value>Error Type</value>
+    </labels>
+    <labels>
+        <fullName>Slack_Task_Header</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Slack Task Header</shortDescription>
+        <value>What I Do?! Task Assigned!</value>
+    </labels>
+    <labels>
+        <fullName>Slack_Task_PS</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Slack Task PS</shortDescription>
+        <value>_Good luck, fair maiden!_ :four_leaf_clover:</value>
+    </labels>
+    <labels>
+        <fullName>Spinner_Analyzing_Log</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Analyzing log spinner alt text</shortDescription>
+        <value>Sending log for analysis!</value>
+    </labels>
+    <labels>
+        <fullName>Spinner_Fetching_Logs</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Fetching logs spinner alt text</shortDescription>
+        <value>Fetching debug logs...</value>
+    </labels>
+    <labels>
+        <fullName>Success</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Success</shortDescription>
+        <value>Analysis underway</value>
+    </labels>
+    <labels>
+        <fullName>Success_Message</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Success Message</shortDescription>
+        <value>We&apos;ll let ya know!</value>
+    </labels>
+    <labels>
+        <fullName>Success_Notification_Body</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Success Notification Body</shortDescription>
+        <value>Click here to see what ya did!</value>
+    </labels>
+    <labels>
+        <fullName>Success_Notification_Title</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Success Notification Title</shortDescription>
+        <value>What I Do?! - Log {0} analyzed!</value>
+    </labels>
+    <labels>
+        <fullName>Success_Notification_Title_File</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Success Notification Title File</shortDescription>
+        <value>What I Do?! - {0} analyzed!</value>
+    </labels>
+    <labels>
+        <fullName>Title</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Title</shortDescription>
+        <value>What I Do?!</value>
+    </labels>
+    <labels>
+        <fullName>Warning</fullName>
+        <categories>WhatIDo</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Warning</shortDescription>
+        <value>What I Do?! really big log warning</value>
+    </labels>
+</CustomLabels>

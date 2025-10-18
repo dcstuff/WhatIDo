@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BotVersion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>v1</fullName>
+    <articleAnswersGPTEnabled>false</articleAnswersGPTEnabled>
+    <botDialogs>
+        <botSteps>
+            <botMessages>
+                <message>Hi! I’m your friendly neighborhood What I Do?! agent, a spiffy AI assistant! I can kick-off a debug log analysis that will tell you what you, or another user, did! Ensure debug logs are enabled for the user whose log you&apos;d like to analyze. And Godspeed.</message>
+                <messageIdentifier>49ef6f42-1eb4-4d9d-bd96-80a46b144043</messageIdentifier>
+            </botMessages>
+            <stepIdentifier>4ba889ed-f315-4817-9890-ce3c2e132c04</stepIdentifier>
+            <type>Message</type>
+        </botSteps>
+        <botSteps>
+            <stepIdentifier>3121757a-8caf-425a-9e50-04f5c67fd0ac</stepIdentifier>
+            <type>Wait</type>
+        </botSteps>
+        <developerName>Welcome</developerName>
+        <isPlaceholderDialog>false</isPlaceholderDialog>
+        <label>Hi! I&apos;m your helpful bot.</label>
+        <showInFooterMenu>false</showInFooterMenu>
+    </botDialogs>
+    <botDialogs>
+        <botSteps>
+            <botMessages>
+                <message>Blergh. Something went wrong. Try again.</message>
+                <messageIdentifier>2e75fd58-078c-4b03-b2c5-1de4093b12af</messageIdentifier>
+            </botMessages>
+            <stepIdentifier>f6623bce-7a39-49fe-bdac-9f045c2f8b95</stepIdentifier>
+            <type>Message</type>
+        </botSteps>
+        <botSteps>
+            <stepIdentifier>93cb5282-7273-4c42-988d-4a3ed69dc263</stepIdentifier>
+            <type>Wait</type>
+        </botSteps>
+        <developerName>Error_Handling</developerName>
+        <isPlaceholderDialog>false</isPlaceholderDialog>
+        <label>Unfortunately, a system error occurred. Let us start again.</label>
+        <showInFooterMenu>false</showInFooterMenu>
+    </botDialogs>
+    <citationsEnabled>false</citationsEnabled>
+    <company>Your company does things. It also occasionally does stuff.</company>
+    <conversationDefinitionPlanners>
+        <genAiPlannerName>WhatIDoAgent</genAiPlannerName>
+    </conversationDefinitionPlanners>
+    <conversationVariables>
+        <dataType>Text</dataType>
+        <description>The Salesforce ID of the running user</description>
+        <developerName>UserId</developerName>
+        <includeInPrompt>true</includeInPrompt>
+        <label>UserId</label>
+        <visibility>Internal</visibility>
+    </conversationVariables>
+    <conversationVariables>
+        <dataType>Text</dataType>
+        <description>This variable may also be referred to as VerifiedCustomerId</description>
+        <developerName>VerifiedCustomerId</developerName>
+        <includeInPrompt>false</includeInPrompt>
+        <label>VerifiedCustomerId</label>
+        <visibility>Internal</visibility>
+    </conversationVariables>
+    <entryDialog>Welcome</entryDialog>
+    <intentDisambiguationEnabled>false</intentDisambiguationEnabled>
+    <intentV3Enabled>false</intentV3Enabled>
+    <knowledgeActionEnabled>false</knowledgeActionEnabled>
+    <knowledgeFallbackEnabled>false</knowledgeFallbackEnabled>
+    <role>Your job is to answer when someone asks what they did, or what a particular user did, and initiate the debug log analysis process.</role>
+    <smallTalkEnabled>false</smallTalkEnabled>
+    <stopRecPrompts>false</stopRecPrompts>
+    <stopWelcomePrompts>false</stopWelcomePrompts>
+    <surfacesEnabled>false</surfacesEnabled>
+    <toneType>Casual</toneType>
+</BotVersion>

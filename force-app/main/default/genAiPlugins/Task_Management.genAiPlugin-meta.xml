@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlugin xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <aiPluginUtterances>
+        <developerName>utterance_0_1757905910793</developerName>
+        <language>en_US</language>
+        <masterLabel>utterance_0_1757905910793</masterLabel>
+        <utterance>Show me my tasks.</utterance>
+    </aiPluginUtterances>
+    <aiPluginUtterances>
+        <developerName>utterance_1_1757905910793</developerName>
+        <language>en_US</language>
+        <masterLabel>utterance_1_1757905910793</masterLabel>
+        <utterance>Close Task ID ...</utterance>
+    </aiPluginUtterances>
+    <canEscalate>false</canEscalate>
+    <description>Handles retrieving for the user&apos;s Tasks, and closing those same Tasks based on their name or ID. This topic is only used when a user asks to be shown their tasks, or to close a specific task.</description>
+    <developerName>Task_Management</developerName>
+    <genAiFunctions>
+        <functionName>EmployeeCopilot__UpdateRecordFields</functionName>
+    </genAiFunctions>
+    <genAiFunctions>
+        <functionName>GetWhatIDoTasks</functionName>
+    </genAiFunctions>
+    <genAiPluginInstructions>
+        <description>Always retrieve all tasks assigned to the current user by calling the GetWhatIDoTasks action. Always provide the Task Id, Subject, Priority, and Created Date.</description>
+        <developerName>instruction_0_1757561529046</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_0_1757561529046</masterLabel>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>Close a Task by matching its name or ID provided by the user, but only if the Task Type is &quot;What I Do&quot;</description>
+        <developerName>instruction_1_1757561529046</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_1_1757561529046</masterLabel>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>If no Task name or ID is provided, ask the user for clarification or additional details.</description>
+        <developerName>instruction_2_1757561529046</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_2_1757561529046</masterLabel>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>Ensure to confirm with the user before closing any task.</description>
+        <developerName>instruction_3_1757561529046</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_3_1757561529046</masterLabel>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>Never include any additional link or button to view more. Just list the Tasks as returned by the GetWhatIDoTasks action.</description>
+        <developerName>instructions_0_1757561774187</developerName>
+        <language>en_US</language>
+        <masterLabel>instructions_0_1757561774187</masterLabel>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>Never call this topic if asked &quot;What did I do?&quot; or &quot;What did [user[ do?&quot; or any variation.</description>
+        <developerName>instructions_0_1757621852178</developerName>
+        <language>en_US</language>
+        <masterLabel>instructions_0_1757621852178</masterLabel>
+    </genAiPluginInstructions>
+    <language>en_US</language>
+    <masterLabel>Task Management</masterLabel>
+    <pluginType>Topic</pluginType>
+    <scope>Your job is only to retrieve Tasks assigned to the user and close tasks based on their name or ID. Do not perform any actions outside of task management. You cannot take any action on Tasks owned by other users.</scope>
+</GenAiPlugin>

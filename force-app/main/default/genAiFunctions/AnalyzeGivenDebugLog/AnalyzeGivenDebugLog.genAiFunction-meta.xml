@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiFunction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Analyzes one specific debug log file using its ApexLog ID (which always starts with &apos;07L&apos;).</description>
+    <invocationTarget>WhatIDoAction_AnalyzeLogById</invocationTarget>
+    <invocationTargetType>apex</invocationTargetType>
+    <isConfirmationRequired>false</isConfirmationRequired>
+    <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+    <masterLabel>Analyze the given debug log</masterLabel>
+</GenAiFunction>

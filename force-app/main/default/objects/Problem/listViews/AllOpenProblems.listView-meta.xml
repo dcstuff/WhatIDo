@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AllOpenProblems</fullName>
+    <columns>Name</columns>
+    <columns>Category</columns>
+    <columns>Subject</columns>
+    <columns>Status</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Status</field>
+        <operation>notEqual</operation>
+        <value>Closed,Resolved,Known Error</value>
+    </filters>
+    <label>All Open Problems</label>
+</ListView>

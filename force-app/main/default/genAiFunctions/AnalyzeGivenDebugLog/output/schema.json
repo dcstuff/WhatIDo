@@ -1,0 +1,15 @@
+{
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "output" : {
+      "title" : "output",
+      "description" : "The output will indicate whether the analysis is queued successfully, else an error message is returned indicating no debug log was found or that the log exceeded the maximum size. If successful and the slack_channel context variable is populated, tell the user to keep an eye out for the results from the What I Do Reply Bot!",
+      "lightning:type" : "lightning__richTextType",
+      "lightning:isPII" : false,
+      "copilotAction:isDisplayable" : false,
+      "copilotAction:isUsedByPlanner" : true,
+      "copilotAction:useHydratedPrompt" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiFunction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Finds and analyzes the most recent debug log for a specific person using their User ID (which always starts with &apos;005&apos;).</description>
+    <invocationTarget>WhatIDoAction_AnalyzeUsersMostRecentLog</invocationTarget>
+    <invocationTargetType>apex</invocationTargetType>
+    <isConfirmationRequired>false</isConfirmationRequired>
+    <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+    <mappingAttributes>
+        <label>userId</label>
+        <name>input_userId</name>
+        <parameterName>userId</parameterName>
+        <parameterType>input</parameterType>
+    </mappingAttributes>
+    <masterLabel>Analyze the given user&apos;s most recent debug log</masterLabel>
+</GenAiFunction>

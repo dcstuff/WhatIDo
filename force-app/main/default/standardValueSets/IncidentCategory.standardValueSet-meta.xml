@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>CodeError</fullName>
+        <default>false</default>
+        <label>CodeError</label>
+    </standardValue>
+    <standardValue>
+        <fullName>DmlError</fullName>
+        <default>false</default>
+        <label>DmlError</label>
+    </standardValue>
+    <standardValue>
+        <fullName>LimitError</fullName>
+        <default>false</default>
+        <label>LimitError</label>
+    </standardValue>
+    <standardValue>
+        <fullName>OtherError</fullName>
+        <default>true</default>
+        <label>OtherError</label>
+    </standardValue>
+    <standardValue>
+        <fullName>QueryError</fullName>
+        <default>false</default>
+        <label>QueryError</label>
+    </standardValue>
+    <standardValue>
+        <fullName>ValidationError</fullName>
+        <default>false</default>
+        <label>ValidationError</label>
+    </standardValue>
+</StandardValueSet>
